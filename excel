@@ -1,3 +1,44 @@
 Excel: Excel is a spreadsheet software developed by Microsoft that allows users to 
 organize, calculate, analyze, and visualize data using rows, columns, formulas, and charts.
 
+->collection cells called range
+
+->A worksheet has 1,048,576 rows (that’s 2^20).
+
+->And 16,384 columns (column A to column XFD).
+
+1) new workbook - ctrl+n
+2)create new sheet - shift+f11
+3) prathi sheet ki 10 lakhs rows untay
+alt e l for delete
+f12  -> save as
+ctrl+space -> select a column
+shift+space -> select a row
+insert row /column -> shift+ctrl+"+"
+delete row/column -> ctrl+"-"
+ctrl+f -> find 
+find and replace : ctrl+h
+all borders : alt h b a
+select till last : shift + ctrl + right arrow/left arrow (data ekkadivaruku undho antha varake vasthadhi) but for total row sleects total row 
+
+one to select : shift + right arrow 
+edit cell : f2 
+rename a sheet:alt h o r
+go to first cell : ctrl + home 
+end to cell : ctrl + right arrow (withoout select go to end)
+ctrl + shift + right arrow ( with select )
+ctrl + shift + down arrow
+redo: ctrl + y
+undo: ctrl+z
+direct delete all duplicates(remove duplicate) : alt a m
+cut:ctrl+x
+filtering: to view the specific data from entire data.
+four types:
+1.text:ALT D F F & SHIFT + CTRL +"L"
+2.NUM : 
+2.DATE:
+3.COLOR: 
+SORTING: Arranging 
+4) data analysis + statistics = data analyst
+5) data analyst+cs = data scientist
+
